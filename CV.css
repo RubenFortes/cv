@@ -1,0 +1,69 @@
+/* Define a cor de fundo e fonte geral da página */
+body {
+    background-color: #f5f7fa; /* Fundo claro */
+    font-family: Arial, Helvetica, sans-serif; /* Fonte sem serifa */
+    margin: 0; /* Remove margens do body */
+    padding: 0; /* Remove preenchimento do body */
+}
+
+/* Centraliza todo o conteúdo e adiciona sombra */
+.container {
+    max-width: 750px; /* Largura máxima do conteúdo */
+    margin: 40px auto; /* Centraliza vertical e horizontalmente */
+    background: #fff; /* Fundo branco da caixa */
+    padding: 30px; /* Espaço interno */
+    box-shadow: 0 4px 24px rgba(0,0,0,0.12); /* Sombra para destaque */
+    border-radius: 8px; /* Cantos arredondados */
+}
+
+/* Estiliza o título principal */
+.container h1 {
+    text-align: center; /* Centraliza texto */
+    margin-bottom: 12px; /* Espaço abaixo do título */
+    font-size: 2.1em; /* Tamanho do texto */
+    color: #215078; /* Cor azul escura */
+}
+
+hr {
+    border: none; /* Remove a linha padrão */
+    height: 2px; /* Altura da linha */
+    background: #215078; /* Cor da linha */
+    margin-bottom: 24px; /* Espaço abaixo da linha */
+}
+
+/* Titulos das secções */
+h2 {
+    color: #2a7da2; /* Cor azul secundária */
+    margin-top: 30px; /* Espaço acima das headings */
+    margin-bottom: 10px; /* Espaço abaixo das headings */
+    font-size: 1.25em; /* Tamanho do texto */
+}
+
+/* Listas não ordenadas */
+ul {
+    list-style-type: disc; /* Marcadores em bolinha */
+    padding-left: 20px; /* Espaço do lado esquerdo */
+}
+
+/* Imagem do perfil */
+.foto {
+    float: right; /* "Empurra" a foto para o lado direito da área */
+    width: 135px; /* Largura da imagem */
+    height: 155px; /* Altura da imagem */
+    object-fit: cover; /* Corta a imagem para caber nas dimensões, sem distorcer */
+    margin-left: 20px; /* Espaço entre a imagem e texto à esquerda */
+    border-radius: 12px; /* Cantos arredondados */
+    border: 2px solid #215078; /* Borda em azul escuro */
+}
+
+/* Destaque para títulos e negrito */
+strong {
+    color: #1b3558; /* Azul escuro */
+}
+
+/* Espaço extra entre secções do CV */
+section {
+    margin-bottom: 24px; /* Espaço entre secções */
+}
+
+
